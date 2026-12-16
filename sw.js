@@ -3,7 +3,7 @@
  * 열쇠는 잠금 화면(lock.js)이 입장 코드로 만들어 IndexedDB에 넣어 둔다(꺼낼 수 없는 CryptoKey).
  * state.json이 그 강의를 잠김·숨김으로 바꾸면 열쇠를 지우고 잠금 화면으로 돌려보낸다. */
 const ROOT = new URL('./', self.registration.scope).pathname;
-const RAW_STATE = 'https://raw.githubusercontent.com/qksrhrrltnf-ctrl/lectures/main/state.json';
+const RAW_STATE = 'https://raw.githubusercontent.com/techedu-lab/lectures/main/state.json';
 const ST_TTL = 20000, MAN_TTL = 60000;
 let stCache = null, stAt = 0;
 const MEM = new Map();
